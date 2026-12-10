@@ -1,0 +1,9 @@
+{
+  "designId": "bracket-demo",
+  "revision": "v1",
+  "artifactDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "license": "Apache-2.0",
+  "bomCount": 1,
+  "verificationPlan": true,
+  "benignScope": true
+}
