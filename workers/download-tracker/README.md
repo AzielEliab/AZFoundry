@@ -2,7 +2,7 @@
 
 Worker name: `azfoundry-download-tracker`.
 
-This source is the landing and counted download. It is not deployed. Tests and a pull request do not deploy it. A deploy happens only after an explicit operator OK, Cloudflare login, and a new KV namespace. Do not describe this tracker as LIVE.
+This source is the landing and counted download. It is not deployed. Tests and a pull request do not deploy it. A deploy happens only after an explicit operator OK and Cloudflare login. Do not describe this tracker as LIVE.
 
 Expected route after that deploy: `https://azfoundry-download-tracker.vibelock.workers.dev/`
 
@@ -14,7 +14,7 @@ The homepage and `/about` include AZFoundry `#hashtag` parts and the About Aziel
 
 ## Count
 
-KV binding `DOWNLOADS`. Create a new namespace titled `AZFOUNDRY_DOWNLOADS` and replace the placeholder id in `wrangler.toml` before deploy. The checked-in id is the all-zero placeholder `00000000000000000000000000000000`. Do not reuse another product's namespace. This repository does not create the namespace.
+KV binding `DOWNLOADS` uses the live namespace titled `AZFOUNDRY_DOWNLOADS` (`88fe67ebbc9e44d695155d150c3b906c`). This repository does not create the namespace.
 
 Key layout: `azfoundry|owner|repo|branch|fork`.
 
