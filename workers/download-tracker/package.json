@@ -1,0 +1,16 @@
+{
+  "name": "azfoundry-download-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AZFoundry download tracker. Serves the 0.1.0 source archive and counts downloads per owner, repo, branch, and fork. Not deployed.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "check": "wrangler check",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.45.0"
+  }
+}
