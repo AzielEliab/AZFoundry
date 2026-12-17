@@ -239,12 +239,12 @@ test("packed archive is the repository gzip and names azfoundry-0.1.0", () => {
   assert.match(text, /"name": "azfoundry"/);
 });
 
-test("wrangler config keeps the placeholder KV id and the required worker name", () => {
+test("wrangler config binds the live AZFOUNDRY_DOWNLOADS KV id and the required worker name", () => {
   const toml = readFileSync(new URL("../wrangler.toml", import.meta.url), "utf8");
   assert.match(toml, /name = "azfoundry-download-tracker"/);
   assert.match(toml, /workers_dev = true/);
   assert.match(toml, /account_id = "ac575a9b822bea2bed97d0ab73aed238"/);
   assert.match(toml, /AZFOUNDRY_DOWNLOADS/);
   const kvIds = [...toml.matchAll(/\[\[kv_namespaces\]\][\s\S]*?\nid = "([0-9a-f]{32})"/g)].map((m) => m[1]);
-  assert.deepEqual(kvIds, ["0".repeat(32)]);
+  assert.deepEqual(kvIds, ["88fe67ebbc9e44d695155d150c3b906c"]);
 });

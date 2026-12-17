@@ -4,13 +4,12 @@ compatibility_date = "2026-12-17"
 workers_dev = true
 account_id = "ac575a9b822bea2bed97d0ab73aed238"
 
-# Placeholder id. Before deploy, create a NEW KV namespace titled AZFOUNDRY_DOWNLOADS
-# and replace this id. Do not reuse another product's namespace id.
+# Live KV namespace titled AZFOUNDRY_DOWNLOADS.
 # Local tests and `wrangler dev` simulate DOWNLOADS and do not need a live id.
 # This file does not create the namespace. Deploy is not run from this repository.
 [[kv_namespaces]]
 binding = "DOWNLOADS"
-id = "00000000000000000000000000000000"
+id = "88fe67ebbc9e44d695155d150c3b906c"
 
 [assets]
 directory = "./public"
